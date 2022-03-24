@@ -8,15 +8,18 @@ ctx.check_hostname = False
 ctx.verify_mode = ssl.CERT_NONE
 
 #http://py4e-data.dr-chuck.net/comments_42.html
+#http://py4e-data.dr-chuck.net/comments_1399342.html
 url = input('Enter - ')
 html = urlopen(url, context=ctx).read()
 soup = BeautifulSoup(html, "html.parser")
 
 # Retrieve all of the anchor tags
-tags = soup('a')
-for tag in tags:
-    # Look at the parts of a tag
-    print('TAG:', tag)
-    print('URL:', tag.get('href', None))
-    print('Contents:', tag.contents[0])
-    print('Attrs:', tag.attrs)
+# tags = soup('span')
+# for tag in tags:
+#     # Look at the parts of a tag
+#     print('TAG:', tag)
+#     print('URL:', tag.get('href', None))
+#     print('Contents:', tag.contents[0])
+#     print('Attrs:', tag.attrs)
+
+spans = soup('span')
