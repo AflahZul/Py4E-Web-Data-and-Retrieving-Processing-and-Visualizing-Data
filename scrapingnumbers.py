@@ -22,4 +22,11 @@ soup = BeautifulSoup(html, "html.parser")
 #     print('Contents:', tag.contents[0])
 #     print('Attrs:', tag.attrs)
 
-spans = soup('span')
+count = 0
+sum = 0
+tags = soup('span')
+for tag in tags:
+    count +=1
+    sum = sum + int(tag.contents[0])
+
+print(sum)
