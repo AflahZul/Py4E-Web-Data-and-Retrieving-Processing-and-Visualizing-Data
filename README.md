@@ -22,3 +22,7 @@ python (serialize) as JSON then send in string to Java (deserialize)
     - Start Tag, End Tag, Text Content, Attribute, Self Closing Tag
     - XML to establish data schema exhange to validate the structure and content of the data
     -XML Documnet (Schema Contract) - XML Validation
+
+JSON
+** JSON is native in JavaScript; native format not in python/or Java
+
